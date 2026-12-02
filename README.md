@@ -60,6 +60,5 @@ Without a key it runs in text mode: paste what a speech model heard and see what
 ## Tests
 
 140 TypeScript tests pass (`npm test`, run on 2 Dec 2026), plus 11 Python tests (`python3 -m pytest python`).
-The Telugu word list needs review by a native speaker.
 
 Built with AI coding agents (Claude Code), directed and reviewed by the author.
