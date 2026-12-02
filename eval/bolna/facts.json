@@ -1,0 +1,52 @@
+{
+ "_how": "status: unverified (Claude guess) | verified (you listened) | skip. Facts: use null when you cannot tell — null fields are not scored. Risks: the risk IDs that SHOULD fire for this call.",
+ "_fields": [
+  "agentName",
+  "district",
+  "country",
+  "feeINR",
+  "visaType (work|visit)",
+  "passportHeld",
+  "salaryPaid",
+  "takenByStranger",
+  "distress [violence, threat, help, deprivation, confinement]",
+  "job",
+  "phones"
+ ],
+ "sample-0001": {
+  "status": "verified",
+  "facts": {
+   "agentName": null,
+   "district": "Jagtial",
+   "country": null,
+   "feeINR": 150000,
+   "visaType": null,
+   "passportHeld": false,
+   "salaryPaid": null,
+   "takenByStranger": null,
+   "distress": [],
+   "job": null,
+   "phones": [
+    "9190000000"
+   ]
+  },
+  "risks": []
+ },
+ "sample-0002": {
+  "status": "verified",
+  "facts": {
+   "agentName": null,
+   "district": null,
+   "country": "Saudi Arabia",
+   "feeINR": null,
+   "visaType": null,
+   "passportHeld": null,
+   "salaryPaid": false,
+   "takenByStranger": null,
+   "distress": [],
+   "job": null,
+   "phones": []
+  },
+  "risks": []
+ }
+}
